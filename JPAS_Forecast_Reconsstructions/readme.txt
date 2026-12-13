@@ -1,7 +1,7 @@
 J-PAS Blue Galaxies: Primordial Power Spectrum Reconstruction with Cobaya
 =============================================================
 
-This repository contains a Cobaya-based analysis that reconstructs the primordial curvature power spectrum P_R(k) using J-PAS Blue galaxy forecast data and a custom likelihood for the galaxy power spectrum monopole.
+This repository contains the Cobaya-based analysis that reconstructs the primordial curvature power spectrum P_R(k) using J-PAS Blue galaxy forecast data and a custom likelihood for the galaxy power spectrum monopole.
 
 Overview
 --------
